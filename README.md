@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm K AKASH 👋
 
-<!--
-**zyneq-akash/zyneq-akash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder, ZYNEQ WORLDWIDE ENTERPRISES LLP**
 
-Here are some ideas to get you started:
+I help businesses grow online through website creation and digital marketing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I Do
+
+- 🌐 Website Creation
+- 📈 Digital Marketing
+- 🚀 Building digital products and online brands
+
+## About ZYNEQ
+
+ZYNEQ WORLDWIDE ENTERPRISES LLP helps businesses build a strong digital presence with modern websites and result-focused digital marketing.
+
+- 📍 Location: Madurai
+- 🌍 Website: [zyneq.com](https://zyneq.com)
+- 💼 LinkedIn: Connect with me on LinkedIn
+
+## Featured Project
+
+- [zyneq-portfolio](https://github.com/zyneq-akash/zyneq-portfolio) — Portfolio website for ZYNEQ at [zyneq.com](https://zyneq.com)
